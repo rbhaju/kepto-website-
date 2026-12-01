@@ -44,6 +44,9 @@
 <link rel="preload" as="image" href="/img/app-home.webp?v=3" imagesrcset="/img/app-home.webp?v=3 600w, /img/app-home-900.webp?v=3 900w" imagesizes="(max-width: 600px) 220px, 280px" fetchpriority="high">
 <link rel="stylesheet" href="/css/site.css?v=24">
 <script>document.documentElement.classList.add('js');</script>
+<!-- l10n:script -->
+<script>(function(){var K='kepto-lang';function g(){try{return localStorage.getItem(K)}catch(e){return null}}function s(v){try{localStorage.setItem(K,v)}catch(e){}}document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('nav.langs a[data-lang]'):null;if(a)s(a.getAttribute('data-lang'))});})();</script>
+<!-- /l10n:script -->
 </head>
 <body>
 
@@ -56,10 +59,10 @@
   </a>
   <nav class="pill-nav" aria-label="主导航">
     <a href="/zh-hans/" class="nav-home active">主页</a>
-    <a href="/news/" hreflang="en">动态</a>
-    <a href="/support/" hreflang="en">支持</a>
-    <a href="/privacy/" hreflang="en" class="nav-legal">隐私</a>
-    <a href="/terms/" hreflang="en" class="nav-legal">条款</a>
+    <a href="/zh-hans/news/">动态</a>
+    <a href="/zh-hans/support/">支持</a>
+    <a href="/zh-hans/privacy/" class="nav-legal">隐私</a>
+    <a href="/zh-hans/terms/" class="nav-legal">条款</a>
   </nav>
 </header>
 
@@ -267,7 +270,7 @@
           <div class="ans"><p>在 iPhone 和 iPad 上，只要打开了 iCloud 同步就可以：证件库的扫描件会自动同步，先在你的设备上加密，再进入你自己的 iCloud，密钥保存在你的 iCloud 钥匙串中，用同一个 Apple ID 登录新设备即可找回。在 Android 上，证件库只留在手机里，从不备份，所以手机丢了，文件就无法恢复，你和我们都做不到。在关闭了 iCloud 同步的 iPhone 上，从未同步过的扫描件也是一样。重要的东西请自己另存一份；证件库里的任何文件都可以分享或下载。</p></div>
         </details>
       </div>
-      <p class="more"><a href="/support/" hreflang="en">在支持页面查看更多解答（英文） →</a></p>
+      <p class="more"><a href="/zh-hans/support/">在支持页面查看更多解答 →</a></p>
     </div>
   </section>
 
@@ -309,7 +312,7 @@
             <input type="hidden" name="tag" value="home">
             <button class="form-submit" type="submit">加入</button>
           </div>
-          <p class="home-news-note">每年几封简短的英文邮件，别的什么都不发。 <a href="/news/" hreflang="en">往期动态</a></p>
+          <p class="home-news-note">每年几封简短的英文邮件，别的什么都不发。 <a href="/zh-hans/news/">往期动态</a></p>
         </form>
       </div>
     </div>
@@ -324,10 +327,9 @@
       Kepto by Retriever Labs Pvt. Ltd. · Registered at the Office of the Company Registrar, Nepal, OCR reg. no. 399717/83/84 · PAN 623700901<br>Bhaktapur Municipality-2, Itachhen, Bhaktapur, Bagmati Province, Nepal<br>Complaints: Rohan Bhaju (Director), +977 9845081875, <a href="mailto:hello@retrieverlabs.net">hello@retrieverlabs.net</a>
     </div>
     <div class="foot-links">
-      <a href="/support/" hreflang="en">支持</a><a href="/privacy/" hreflang="en">隐私</a><a href="/terms/" hreflang="en">条款</a><a href="/delete-data/" hreflang="en">删除你的数据</a><a href="/guides/" hreflang="en">指南</a><a href="/news/" hreflang="en">动态</a><a href="https://apps.apple.com/app/kepto/id6775776531" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=au.com.retrieverlabs.kepto" target="_blank" rel="noopener">Google Play</a>
+      <a href="/zh-hans/support/">支持</a><a href="/zh-hans/privacy/">隐私</a><a href="/zh-hans/terms/">条款</a><a href="/zh-hans/delete-data/">删除你的数据</a><a href="/zh-hans/guides/">指南</a><a href="/zh-hans/news/">动态</a><a href="https://apps.apple.com/app/kepto/id6775776531" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=au.com.retrieverlabs.kepto" target="_blank" rel="noopener">Google Play</a>
     </div>
-    <p class="foot-note"><a href="/privacy/" hreflang="en">隐私政策</a>和<a href="/terms/" hreflang="en">使用条款</a>仅提供英文版，支持、动态和指南页面也是英文。</p>
-    <nav class="langs" aria-label="语言"><a href="/" lang="en" hreflang="en">English</a><a href="/es/" lang="es" hreflang="es">Español</a><a href="/fr/" lang="fr" hreflang="fr">Français</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/it/" lang="it" hreflang="it">Italiano</a><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></nav>
+    <nav class="langs" aria-label="语言"><a href="/" lang="en" hreflang="en" data-lang="en">English</a><a href="/es/" lang="es" hreflang="es" data-lang="es">Español</a><a href="/fr/" lang="fr" hreflang="fr" data-lang="fr">Français</a><a href="/de/" lang="de" hreflang="de" data-lang="de">Deutsch</a><a href="/it/" lang="it" hreflang="it" data-lang="it">Italiano</a><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR" data-lang="pt-br">Português</a><a href="/id/" lang="id" hreflang="id" data-lang="id">Bahasa Indonesia</a><a href="/ja/" lang="ja" hreflang="ja" data-lang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko" data-lang="ko">한국어</a><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-hans" aria-current="page">简体中文</a><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-hant">繁體中文</a></nav>
   </div>
 </footer>
 

@@ -44,6 +44,9 @@
 <link rel="preload" as="image" href="/img/app-home.webp?v=3" imagesrcset="/img/app-home.webp?v=3 600w, /img/app-home-900.webp?v=3 900w" imagesizes="(max-width: 600px) 220px, 280px" fetchpriority="high">
 <link rel="stylesheet" href="/css/site.css?v=24">
 <script>document.documentElement.classList.add('js');</script>
+<!-- l10n:script -->
+<script>(function(){var K='kepto-lang';function g(){try{return localStorage.getItem(K)}catch(e){return null}}function s(v){try{localStorage.setItem(K,v)}catch(e){}}document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('nav.langs a[data-lang]'):null;if(a)s(a.getAttribute('data-lang'))});})();</script>
+<!-- /l10n:script -->
 </head>
 <body>
 
@@ -56,10 +59,10 @@
   </a>
   <nav class="pill-nav" aria-label="Navegação principal">
     <a href="/pt-br/" class="nav-home active">Início</a>
-    <a href="/news/" hreflang="en">Novidades</a>
-    <a href="/support/" hreflang="en">Suporte</a>
-    <a href="/privacy/" hreflang="en" class="nav-legal">Privacidade</a>
-    <a href="/terms/" hreflang="en" class="nav-legal">Termos</a>
+    <a href="/pt-br/news/">Novidades</a>
+    <a href="/pt-br/support/">Suporte</a>
+    <a href="/pt-br/privacy/" class="nav-legal">Privacidade</a>
+    <a href="/pt-br/terms/" class="nav-legal">Termos</a>
   </nav>
 </header>
 
@@ -267,7 +270,7 @@
           <div class="ans"><p>No iPhone e iPad, sim, enquanto a sincronização do iCloud estiver ligada: os documentos do cofre sincronizam sozinhos, criptografados no seu aparelho antes de irem para o seu próprio iCloud, com a chave guardada nas Chaves do iCloud, e voltam em um aparelho novo com o mesmo ID Apple. No Android, o cofre fica no celular e nunca entra em backup, então se o celular for perdido os documentos não podem ser recuperados, nem por você nem por nós. O mesmo vale para documentos que nunca sincronizaram em um iPhone com a sincronização do iCloud desligada. Guarde sua própria cópia do que é importante; você pode compartilhar ou baixar qualquer documento do cofre.</p></div>
         </details>
       </div>
-      <p class="more"><a href="/support/" hreflang="en">Mais respostas na página de suporte (em inglês) →</a></p>
+      <p class="more"><a href="/pt-br/support/">Mais respostas na página de suporte →</a></p>
     </div>
   </section>
 
@@ -309,7 +312,7 @@
             <input type="hidden" name="tag" value="home">
             <button class="form-submit" type="submit">Inscrever</button>
           </div>
-          <p class="home-news-note">Um e-mail curto, em inglês, algumas vezes por ano. Nada mais. <a href="/news/" hreflang="en">Novidades anteriores</a></p>
+          <p class="home-news-note">Um e-mail curto, em inglês, algumas vezes por ano. Nada mais. <a href="/pt-br/news/">Novidades anteriores</a></p>
         </form>
       </div>
     </div>
@@ -324,10 +327,9 @@
       Kepto by Retriever Labs Pvt. Ltd. · Registered at the Office of the Company Registrar, Nepal, OCR reg. no. 399717/83/84 · PAN 623700901<br>Bhaktapur Municipality-2, Itachhen, Bhaktapur, Bagmati Province, Nepal<br>Complaints: Rohan Bhaju (Director), +977 9845081875, <a href="mailto:hello@retrieverlabs.net">hello@retrieverlabs.net</a>
     </div>
     <div class="foot-links">
-      <a href="/support/" hreflang="en">Suporte</a><a href="/privacy/" hreflang="en">Privacidade</a><a href="/terms/" hreflang="en">Termos</a><a href="/delete-data/" hreflang="en">Apagar seus dados</a><a href="/guides/" hreflang="en">Guias</a><a href="/news/" hreflang="en">Novidades</a><a href="https://apps.apple.com/app/kepto/id6775776531" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=au.com.retrieverlabs.kepto" target="_blank" rel="noopener">Google Play</a>
+      <a href="/pt-br/support/">Suporte</a><a href="/pt-br/privacy/">Privacidade</a><a href="/pt-br/terms/">Termos</a><a href="/pt-br/delete-data/">Apagar seus dados</a><a href="/pt-br/guides/">Guias</a><a href="/pt-br/news/">Novidades</a><a href="https://apps.apple.com/app/kepto/id6775776531" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=au.com.retrieverlabs.kepto" target="_blank" rel="noopener">Google Play</a>
     </div>
-    <p class="foot-note">A <a href="/privacy/" hreflang="en">Política de Privacidade</a> e os <a href="/terms/" hreflang="en">Termos de Uso</a> estão em inglês, assim como as páginas de suporte, novidades e guias.</p>
-    <nav class="langs" aria-label="Idioma"><a href="/" lang="en" hreflang="en">English</a><a href="/es/" lang="es" hreflang="es">Español</a><a href="/fr/" lang="fr" hreflang="fr">Français</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/it/" lang="it" hreflang="it">Italiano</a><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR" aria-current="page">Português</a><a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></nav>
+    <nav class="langs" aria-label="Idioma"><a href="/" lang="en" hreflang="en" data-lang="en">English</a><a href="/es/" lang="es" hreflang="es" data-lang="es">Español</a><a href="/fr/" lang="fr" hreflang="fr" data-lang="fr">Français</a><a href="/de/" lang="de" hreflang="de" data-lang="de">Deutsch</a><a href="/it/" lang="it" hreflang="it" data-lang="it">Italiano</a><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR" data-lang="pt-br" aria-current="page">Português</a><a href="/id/" lang="id" hreflang="id" data-lang="id">Bahasa Indonesia</a><a href="/ja/" lang="ja" hreflang="ja" data-lang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko" data-lang="ko">한국어</a><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-hans">简体中文</a><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-hant">繁體中文</a></nav>
   </div>
 </footer>
 

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kepto: scanner de recibos e controle de garantias para iPhone e Android</title>
+<meta name="description" content="O Kepto guarda todos os recibos, garantias, contas e documentos importantes no seu celular. Digitalize um recibo e receba um lembrete antes de a garantia acabar. Sem conta.">
+<link rel="canonical" href="https://kepto.com.au/pt-br/">
+<link rel="alternate" hreflang="en" href="https://kepto.com.au/">
+<link rel="alternate" hreflang="es" href="https://kepto.com.au/es/">
+<link rel="alternate" hreflang="fr" href="https://kepto.com.au/fr/">
+<link rel="alternate" hreflang="de" href="https://kepto.com.au/de/">
+<link rel="alternate" hreflang="it" href="https://kepto.com.au/it/">
+<link rel="alternate" hreflang="pt-BR" href="https://kepto.com.au/pt-br/">
+<link rel="alternate" hreflang="id" href="https://kepto.com.au/id/">
+<link rel="alternate" hreflang="ja" href="https://kepto.com.au/ja/">
+<link rel="alternate" hreflang="ko" href="https://kepto.com.au/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://kepto.com.au/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://kepto.com.au/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://kepto.com.au/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kepto">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://kepto.com.au/pt-br/">
+<meta property="og:title" content="Kepto: guarde a prova do que você comprou">
+<meta property="og:description" content="O Kepto guarda todos os recibos, garantias, contas e documentos importantes no seu celular. Digitalize um recibo e receba um lembrete antes de a garantia acabar. Sem conta.">
+<meta property="og:image" content="https://kepto.com.au/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kepto em dois celulares ao lado das palavras Keep proof of what you bought">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kepto: guarde a prova do que você comprou">
+<meta name="twitter:description" content="O Kepto guarda todos os recibos, garantias, contas e documentos importantes no seu celular. Digitalize um recibo e receba um lembrete antes de a garantia acabar. Sem conta.">
+<meta name="twitter:image" content="https://kepto.com.au/img/og.jpg">
+<link rel="apple-touch-icon" href="/img/kepto-icon.png">
+<meta name="apple-itunes-app" content="app-id=6775776531">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "pt-BR", "mainEntity": [{"@type": "Question", "name": "Meus dados são privados?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O Kepto não tem conta, anúncios nem rastreamento, e nenhum servidor da Retriever Labs recebe seus dados. Seus recibos, fotos e documentos são processados e guardados no seu aparelho."}}, {"@type": "Question", "name": "Quanto custa o Kepto?", "acceptedAnswer": {"@type": "Answer", "text": "O Kepto é grátis para até 25 recibos. O Kepto+ é uma compra única, não uma assinatura, e libera itens ilimitados, foto em cada recibo, documentos ilimitados no cofre, exportações, lembretes de manutenção, categorias personalizadas e estatísticas avançadas."}}, {"@type": "Question", "name": "O Kepto precisa de internet?", "acceptedAnswer": {"@type": "Answer", "text": "Não. A digitalização, a leitura, os lembretes e todo o resto rodam no seu aparelho, então o Kepto funciona totalmente offline. No iPhone, a sincronização do iCloud usa sua conexão quando ela está disponível. No Android, o app não pede nenhuma permissão de internet."}}, {"@type": "Question", "name": "O Kepto tem para Android?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O Kepto roda no iPhone, iPad e Android, e você encontra na App Store e no Google Play."}}, {"@type": "Question", "name": "Troquei de celular. Meus dados voltam?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, se a sincronização do iCloud (iPhone) ou o backup no Google (Android) estava ligado. Entre com o mesmo ID Apple ou a mesma conta Google e seus recibos voltam. No iPhone e iPad, os documentos do cofre também voltam, porque sincronizam com o iCloud. No Android, o cofre fica no celular antigo."}}, {"@type": "Question", "name": "Consigo recuperar os documentos do cofre se perder o celular?", "acceptedAnswer": {"@type": "Answer", "text": "No iPhone e iPad, sim, enquanto a sincronização do iCloud estiver ligada: os documentos do cofre sincronizam sozinhos, criptografados no seu aparelho antes de irem para o seu próprio iCloud, com a chave guardada nas Chaves do iCloud, e voltam em um aparelho novo com o mesmo ID Apple. No Android, o cofre fica no celular e nunca entra em backup, então se o celular for perdido os documentos não podem ser recuperados, nem por você nem por nós. O mesmo vale para documentos que nunca sincronizaram em um iPhone com a sincronização do iCloud desligada. Guarde sua própria cópia do que é importante; você pode compartilhar ou baixar qualquer documento do cofre."}}]}</script>
+<meta name="theme-color" content="#FAF6EC">
+<link rel="icon" type="image/png" sizes="96x96" href="/img/kepto-icon-96.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap">
+<link rel="preload" as="image" href="/img/app-home.webp?v=3" imagesrcset="/img/app-home.webp?v=3 600w, /img/app-home-900.webp?v=3 900w" imagesizes="(max-width: 600px) 220px, 280px" fetchpriority="high">
+<link rel="stylesheet" href="/css/site.css?v=24">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- Generated by _l10n/build.py from _l10n/pt-br.json. Edit those, not this file. -->
+
+<header class="site-head">
+  <a class="brand" href="/pt-br/">
+    <img src="/img/kepto-logo-sm.png" alt="">
+    <span>Kepto</span>
+  </a>
+  <nav class="pill-nav" aria-label="Navegação principal">
+    <a href="/pt-br/" class="nav-home active">Início</a>
+    <a href="/news/" hreflang="en">Novidades</a>
+    <a href="/support/" hreflang="en">Suporte</a>
+    <a href="/privacy/" hreflang="en" class="nav-legal">Privacidade</a>
+    <a href="/terms/" hreflang="en" class="nav-legal">Termos</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Guarde a prova do que você comprou<span class="dot">.</span></h1>
+      <p class="hero-sub">Um scanner de recibos e controle de garantias. Todos os recibos, garantias, contas e documentos importantes em um só lugar, guardados no seu celular.</p>
+      <div class="stores">
+  <a class="store" href="https://apps.apple.com/au/app/kepto/id6775776531" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.23 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.39.81 1.4-.02 2.28-1.27 3.13-2.53.99-1.45 1.4-2.86 1.42-2.93-.03-.01-2.72-1.04-2.75-4.12zM14.7 4.5c.71-.86 1.19-2.06 1.06-3.25-1.02.04-2.26.68-3 1.54-.66.76-1.24 1.98-1.08 3.15 1.14.09 2.3-.58 3.02-1.44z"/></svg>
+    <span><small>Baixar na</small>App Store</span>
+  </a>
+  <a class="store" href="https://play.google.com/store/apps/details?id=au.com.retrieverlabs.kepto" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>
+    <span><small>Disponível no</small>Google Play</span>
+  </a>
+</div>
+      <p class="rank"><b>Chegou ao 17º lugar em Produtividade</b> na App Store da Austrália, novembro de 2026</p>
+      <p class="rank"><b>Mais de 3.000 pessoas</b> já desbloquearam o Kepto+</p>
+      <p class="note">No iPhone, iPad e Android. <a href="#how">Veja como funciona</a></p>
+      <p class="note lang-note">O Kepto está todo em português. Por enquanto os recibos são lidos em inglês; os outros podem ser digitados.</p>
+    </div>
+
+    <div class="hero-art">
+      <div class="notif one"><img src="/img/kepto-icon-96.png" width="96" height="96" alt=""><div><span class="n-app">Kepto<i>agora</i></span><b>Aviso de garantia</b><span>A garantia do seu smartwatch acaba em 30 dias. Toque para ver o recibo.</span></div></div>
+      <div class="phone back"><img src="/img/app-detect.webp" srcset="/img/app-detect.webp 600w, /img/app-detect-900.webp 900w" sizes="(max-width: 600px) 220px, 280px" width="600" height="1304" alt="O Kepto reconhecendo uma conta de luz digitalizada e oferecendo acompanhá-la"></div>
+      <div class="phone front"><img src="/img/app-home.webp?v=3" srcset="/img/app-home.webp?v=3 600w, /img/app-home-900.webp?v=3 900w" sizes="(max-width: 600px) 220px, 280px" width="600" height="1304" fetchpriority="high" alt="O Kepto no iPhone: a tela inicial com o total da coleção, um anel de 67% coberto e os recibos mais recentes acima de uma barra de abas flutuante"></div>
+      <div class="notif two"><img src="/img/kepto-icon-96.png" width="96" height="96" alt=""><div><span class="n-app">Kepto<i>há 2 min</i></span><b>Renovação próxima</b><span>O StreamBox renova em 2 dias por A$ 18,99.</span></div></div>
+    </div>
+  </section>
+
+  <!-- WHAT IT COVERS -->
+  <section class="section tinted">
+    <div class="wrap center">
+      <div class="kicker">Garantias</div>
+      <h2>Saiba o que ainda tem garantia<span class="dot">.</span></h2>
+      <p class="lede">Guarde o recibo uma vez e o Kepto faz a contagem regressiva de cada garantia. Contas, assinaturas e documentos como o passaporte e o documento do carro ficam ao lado, e os widgets da tela inicial mostram o que está acabando, o que vence ou aquela única coisa que você quer acompanhar.</p>
+    </div>
+    <div class="keeps">
+      <div class="keeps-track">
+        <div class="keep"><img src="/img/item-coffee.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Máquina de espresso</b><span class="stamp">Coberto</span><small>Faltam <strong>2,0</strong> anos</small></div>
+        <div class="keep"><img src="/img/item-washer.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Máquina de lavar</b><span class="stamp">Coberto</span><small>Faltam <strong>4,9</strong> anos</small></div>
+        <div class="keep"><img src="/img/item-watch.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Smartwatch</b><span class="stamp">Coberto</span><small>Faltam <strong>1,4</strong> anos</small></div>
+        <div class="keep"><img src="/img/item-tv.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Televisão</b><span class="stamp">Coberto</span><small>Faltam <strong>2,7</strong> anos</small></div>
+        <div class="keep"><img src="/img/item-laptop.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Notebook</b><span class="stamp">Coberto</span><small>Faltam <strong>0,8</strong> anos</small></div>
+        <div class="keep"><img src="/img/item-headphones.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Fones de ouvido</b><span class="stamp">Coberto</span><small>Faltam <strong>1,1</strong> anos</small></div>
+        <div class="keep"><img src="/img/item-fridge.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Geladeira</b><span class="stamp">Coberto</span><small>Faltam <strong>3,5</strong> anos</small></div>
+        <div class="keep"><img src="/img/item-camera.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Câmera</b><span class="stamp">Coberto</span><small>Faltam <strong>1,9</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-coffee.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Máquina de espresso</b><span class="stamp">Coberto</span><small>Faltam <strong>2,0</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-washer.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Máquina de lavar</b><span class="stamp">Coberto</span><small>Faltam <strong>4,9</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-watch.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Smartwatch</b><span class="stamp">Coberto</span><small>Faltam <strong>1,4</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-tv.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Televisão</b><span class="stamp">Coberto</span><small>Faltam <strong>2,7</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-laptop.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Notebook</b><span class="stamp">Coberto</span><small>Faltam <strong>0,8</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-headphones.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Fones de ouvido</b><span class="stamp">Coberto</span><small>Faltam <strong>1,1</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-fridge.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Geladeira</b><span class="stamp">Coberto</span><small>Faltam <strong>3,5</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-camera.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Câmera</b><span class="stamp">Coberto</span><small>Faltam <strong>1,9</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-coffee.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Máquina de espresso</b><span class="stamp">Coberto</span><small>Faltam <strong>2,0</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-washer.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Máquina de lavar</b><span class="stamp">Coberto</span><small>Faltam <strong>4,9</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-watch.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Smartwatch</b><span class="stamp">Coberto</span><small>Faltam <strong>1,4</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-tv.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Televisão</b><span class="stamp">Coberto</span><small>Faltam <strong>2,7</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-laptop.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Notebook</b><span class="stamp">Coberto</span><small>Faltam <strong>0,8</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-headphones.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Fones de ouvido</b><span class="stamp">Coberto</span><small>Faltam <strong>1,1</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-fridge.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Geladeira</b><span class="stamp">Coberto</span><small>Faltam <strong>3,5</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-camera.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Câmera</b><span class="stamp">Coberto</span><small>Faltam <strong>1,9</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-coffee.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Máquina de espresso</b><span class="stamp">Coberto</span><small>Faltam <strong>2,0</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-washer.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Máquina de lavar</b><span class="stamp">Coberto</span><small>Faltam <strong>4,9</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-watch.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Smartwatch</b><span class="stamp">Coberto</span><small>Faltam <strong>1,4</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-tv.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Televisão</b><span class="stamp">Coberto</span><small>Faltam <strong>2,7</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-laptop.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Notebook</b><span class="stamp">Coberto</span><small>Faltam <strong>0,8</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-headphones.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Fones de ouvido</b><span class="stamp">Coberto</span><small>Faltam <strong>1,1</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-fridge.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Geladeira</b><span class="stamp">Coberto</span><small>Faltam <strong>3,5</strong> anos</small></div>
+        <div class="keep" aria-hidden="true"><img src="/img/item-camera.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><b>Câmera</b><span class="stamp">Coberto</span><small>Faltam <strong>1,9</strong> anos</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="kicker">Como funciona</div>
+      <h2>Do recibo amassado à garantia em dia<span class="dot">.</span></h2>
+      <div class="steps">
+        <article class="card step reveal">
+          <span class="step-n">1</span>
+          <div class="step-copy">
+            <h3>Fotografe o recibo.</h3>
+            <p>Digitalize, ou escolha uma foto ou um PDF. O Kepto lê no seu celular e sabe diferenciar um recibo de uma conta. Comece a digitalizar com um toque pelo ícone do app, pela tela bloqueada ou pelas Configurações rápidas.</p>
+          </div>
+          <div class="step-shot"><div class="phone"><img src="/img/app-scan.webp" srcset="/img/app-scan.webp 600w, /img/app-scan-900.webp 900w" sizes="(max-width: 600px) 220px, 280px" width="600" height="1304" loading="lazy" alt="O Kepto contornando em dourado um recibo digitalizado, com os botões Girar, Limpar e Usar"></div></div>
+        </article>
+        <article class="card step reveal">
+          <span class="step-n">2</span>
+          <div class="step-copy">
+            <h3>Confira os detalhes.</h3>
+            <p>Nos recibos impressos em inglês, loja, preço, data e garantia são preenchidos para você. Um recibo ou nota fiscal em PDF com vários itens? Marque os que quer guardar e cada um vira um recibo separado.</p>
+          </div>
+          <div class="step-shot"><div class="phone"><img src="/img/app-split.webp" srcset="/img/app-split.webp 600w, /img/app-split-900.webp 900w" sizes="(max-width: 600px) 220px, 280px" width="600" height="1304" loading="lazy" alt="Adicionando uma nota com dois itens: um monitor e um teclado marcados, com a opção de salvar mais de um ligada"></div></div>
+        </article>
+        <article class="card step reveal">
+          <span class="step-n">3</span>
+          <div class="step-copy">
+            <h3>Pode esquecer.</h3>
+            <p>O Kepto conta os dias e avisa antes de cada garantia acabar, no horário que você escolher. Adicione seus próprios lembretes a qualquer coisa.</p>
+          </div>
+          <div class="step-shot"><div class="phone"><img src="/img/app-items.webp?v=2" srcset="/img/app-items.webp?v=2 600w, /img/app-items-900.webp?v=2 900w" sizes="(max-width: 600px) 220px, 280px" width="600" height="1304" loading="lazy" alt="A lista de itens com cartões completos: cada recibo com o desenho da categoria, a loja, o preço e os dias de garantia que faltam"></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VAULT -->
+  <section class="section night">
+    <div class="wrap">
+      <div class="night-copy">
+        <div class="kicker">Cofre de documentos</div>
+        <h2>Passaporte, CNH e documentos, trancados no Kepto<span class="dot">.</span></h2>
+        <p class="lede">Digitalize documentos importantes direto para um cofre criptografado. Ative o bloqueio do app para deixar todo o Kepto atrás da mesma tranca.</p>
+        <ul class="ticks">
+          <li>Cada página é criptografada no seu celular antes de ir para qualquer lugar</li>
+          <li>Só abre com Face ID, Touch ID, sua digital ou o bloqueio de tela</li>
+          <li>Sincroniza pelo seu próprio iCloud no iPhone e iPad, ainda criptografado; no Android fica no celular</li>
+        </ul>
+      </div>
+      <div class="night-art">
+        <div class="phone"><img src="/img/app-vault.webp?v=2" srcset="/img/app-vault.webp?v=2 600w, /img/app-vault-900.webp?v=2 900w" sizes="(max-width: 600px) 220px, 280px" width="600" height="1304" loading="lazy" alt="O cofre do Kepto com cartões de foto: um cartão de saúde, uma carteira de motorista e um passaporte de exemplo, cada um com a prévia da primeira página e marcado como criptografado"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section" id="pricing">
+    <div class="wrap">
+      <div class="plus reveal">
+        <span class="tab">Sem assinatura</span>
+        <div>
+          <div class="kicker">Kepto+</div>
+          <h2>Pague uma vez. Seu para sempre<span class="dot">.</span></h2>
+          <p class="lede">O Kepto é grátis para começar. O Kepto+ é uma compra única, não uma assinatura. O preço do seu país aparece na App Store e no Google Play.</p>
+          <div class="plans">
+            <div class="plan best">
+              <div><b>Kepto+</b><small>Recibos, contas, assinaturas e documentos no cofre sem limite</small></div>
+              <em>Compra única</em>
+            </div>
+            <div class="plan">
+              <div><b>Kepto</b><small>Até 25 recibos, um documento no cofre, uma conta ou assinatura</small></div>
+              <em>Grátis</em>
+            </div>
+          </div>
+        </div>
+        <div>
+          <ul class="perks">
+            <li>A versão grátis inclui todos os temas, avisos de garantia, sincronização, backup e restauração, controle de impostos e mais de 150 moedas.</li>
+            <li>O Kepto+ adiciona uma foto em cada recibo. A versão grátis guarda foto nos 5 primeiros.</li>
+            <li>Exportação de todo o seu arquivo em PDF e CSV, com períodos de datas.</li>
+            <li>Lembretes de manutenção, estatísticas avançadas e categorias personalizadas.</li>
+          </ul>
+          <div class="stores">
+  <a class="store" href="https://apps.apple.com/au/app/kepto/id6775776531" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.23 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.39.81 1.4-.02 2.28-1.27 3.13-2.53.99-1.45 1.4-2.86 1.42-2.93-.03-.01-2.72-1.04-2.75-4.12zM14.7 4.5c.71-.86 1.19-2.06 1.06-3.25-1.02.04-2.26.68-3 1.54-.66.76-1.24 1.98-1.08 3.15 1.14.09 2.3-.58 3.02-1.44z"/></svg>
+    <span><small>Baixar na</small>App Store</span>
+  </a>
+  <a class="store" href="https://play.google.com/store/apps/details?id=au.com.retrieverlabs.kepto" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>
+    <span><small>Disponível no</small>Google Play</span>
+  </a>
+</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUESTIONS -->
+  <section class="section tinted">
+    <div class="wrap">
+      <div class="center">
+        <div class="kicker">Bom saber</div>
+        <h2>O que as pessoas perguntam<span class="dot">.</span></h2>
+      </div>
+      <div class="faq">
+        <details name="faq">
+          <summary>Meus dados são privados?</summary>
+          <div class="ans"><p>Sim. O Kepto não tem conta, anúncios nem rastreamento, e nenhum servidor da Retriever Labs recebe seus dados. Seus recibos, fotos e documentos são processados e guardados no seu aparelho.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Quanto custa o Kepto?</summary>
+          <div class="ans"><p>O Kepto é grátis para até 25 recibos. O Kepto+ é uma compra única, não uma assinatura, e libera itens ilimitados, foto em cada recibo, documentos ilimitados no cofre, exportações, lembretes de manutenção, categorias personalizadas e estatísticas avançadas.</p></div>
+        </details>
+        <details name="faq">
+          <summary>O Kepto precisa de internet?</summary>
+          <div class="ans"><p>Não. A digitalização, a leitura, os lembretes e todo o resto rodam no seu aparelho, então o Kepto funciona totalmente offline. No iPhone, a sincronização do iCloud usa sua conexão quando ela está disponível. No Android, o app não pede nenhuma permissão de internet.</p></div>
+        </details>
+        <details name="faq">
+          <summary>O Kepto tem para Android?</summary>
+          <div class="ans"><p>Sim. O Kepto roda no iPhone, iPad e Android, e você encontra na App Store e no Google Play.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Troquei de celular. Meus dados voltam?</summary>
+          <div class="ans"><p>Sim, se a sincronização do iCloud (iPhone) ou o backup no Google (Android) estava ligado. Entre com o mesmo ID Apple ou a mesma conta Google e seus recibos voltam. No iPhone e iPad, os documentos do cofre também voltam, porque sincronizam com o iCloud. No Android, o cofre fica no celular antigo.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Consigo recuperar os documentos do cofre se perder o celular?</summary>
+          <div class="ans"><p>No iPhone e iPad, sim, enquanto a sincronização do iCloud estiver ligada: os documentos do cofre sincronizam sozinhos, criptografados no seu aparelho antes de irem para o seu próprio iCloud, com a chave guardada nas Chaves do iCloud, e voltam em um aparelho novo com o mesmo ID Apple. No Android, o cofre fica no celular e nunca entra em backup, então se o celular for perdido os documentos não podem ser recuperados, nem por você nem por nós. O mesmo vale para documentos que nunca sincronizaram em um iPhone com a sincronização do iCloud desligada. Guarde sua própria cópia do que é importante; você pode compartilhar ou baixar qualquer documento do cofre.</p></div>
+        </details>
+      </div>
+      <p class="more"><a href="/support/" hreflang="en">Mais respostas na página de suporte (em inglês) →</a></p>
+    </div>
+  </section>
+
+  <!-- WHO MAKES KEPTO -->
+  <section class="section maker" id="about">
+    <div class="wrap maker-grid">
+      <div class="maker-head">
+        <div class="kicker">Quem faz o Kepto</div>
+        <h2>Criado depois de perder os recibos<span class="dot">.</span></h2>
+        <figure class="maker-photo"><img src="/img/rohan-480.webp" srcset="/img/rohan-480.webp 480w, /img/rohan-800.webp 800w" sizes="(max-width: 900px) 300px, 360px" width="800" height="1000" loading="lazy" alt="Rohan, que faz o Kepto, sorrindo de moletom em uma passarela de tijolos e madeira entalhada"><figcaption><b>Rohan</b>Retriever Labs</figcaption></figure>
+      </div>
+      <div class="maker-story">
+        <p>Sou o Rohan, da Retriever Labs, e criei o Kepto. Morei oito anos em Sydney e trabalhei com TI, inclusive na NSW Ambulance. Quando chegou a hora de voltar para casa, em Katmandu, precisei vender quase tudo o que tinha, e foi aí que os recibos sumiram: alguns apagados do meu e-mail, outros perdidos ao trocar de celular, outros apagados para liberar espaço. Uma fase que já era estressante ficou ainda mais difícil.</p>
+        <p>Procurei um app para guardar recibos e acompanhar garantias, e todos tinham os mesmos três problemas:</p>
+        <ol class="gripes">
+          <li><b>Uns 40 dólares por ano.</b> Uma assinatura para guardar alguns recibos, em um app que você talvez abra duas vezes por ano.</li>
+          <li><b>Cadastre-se primeiro.</b> Uma conta antes de poder fazer qualquer coisa.</li>
+          <li><b>Seus dados nos servidores deles.</b> O que você comprou, onde, quando e por quanto. É um retrato detalhado da vida de alguém, e entregar isso não parecia certo.</li>
+        </ol>
+        <p>Então criei o app que eu queria: pague uma vez, sem conta, e tudo fica no seu celular. Comecei o Kepto em Sydney e continuo desenvolvendo do Nepal.</p>
+        <div class="card trust">
+          <p><b>Você não precisa confiar em onde eu estou.</b>Não há conta nem cadastro, e seus recibos ficam no seu celular e no seu próprio backup do iCloud ou do Google. Não tenho servidor que guarde esses dados, então não há nada seu para eu ver.</p>
+        </div>
+        <div class="stores">
+  <a class="store" href="https://apps.apple.com/au/app/kepto/id6775776531" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.04c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.23 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.39.81 1.4-.02 2.28-1.27 3.13-2.53.99-1.45 1.4-2.86 1.42-2.93-.03-.01-2.72-1.04-2.75-4.12zM14.7 4.5c.71-.86 1.19-2.06 1.06-3.25-1.02.04-2.26.68-3 1.54-.66.76-1.24 1.98-1.08 3.15 1.14.09 2.3-.58 3.02-1.44z"/></svg>
+    <span><small>Baixar na</small>App Store</span>
+  </a>
+  <a class="store" href="https://play.google.com/store/apps/details?id=au.com.retrieverlabs.kepto" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>
+    <span><small>Disponível no</small>Google Play</span>
+  </a>
+</div>
+        <form class="news-signup home-news" action="https://buttondown.com/api/emails/embed-subscribe/kepto" method="post">
+          <label class="form-label" for="home-news-email">Fique sabendo das novidades do Kepto</label>
+          <div class="news-signup-row">
+            <input class="form-input" id="home-news-email" type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+            <input type="hidden" name="embed" value="1">
+            <input type="hidden" name="tag" value="home">
+            <button class="form-submit" type="submit">Inscrever</button>
+          </div>
+          <p class="home-news-note">Um e-mail curto, em inglês, algumas vezes por ano. Nada mais. <a href="/news/" hreflang="en">Novidades anteriores</a></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-brand"><img src="/img/kepto-logo-sm.png" alt="">Kepto</div>
+    <div class="lp-foot" lang="en">
+      Kepto by Retriever Labs Pvt. Ltd. · Registered at the Office of the Company Registrar, Nepal, OCR reg. no. 399717/83/84 · PAN 623700901<br>Bhaktapur Municipality-2, Itachhen, Bhaktapur, Bagmati Province, Nepal<br>Complaints: Rohan Bhaju (Director), +977 9845081875, <a href="mailto:hello@retrieverlabs.net">hello@retrieverlabs.net</a>
+    </div>
+    <div class="foot-links">
+      <a href="/support/" hreflang="en">Suporte</a><a href="/privacy/" hreflang="en">Privacidade</a><a href="/terms/" hreflang="en">Termos</a><a href="/delete-data/" hreflang="en">Apagar seus dados</a><a href="/guides/" hreflang="en">Guias</a><a href="/news/" hreflang="en">Novidades</a><a href="https://apps.apple.com/au/app/kepto/id6775776531" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=au.com.retrieverlabs.kepto" target="_blank" rel="noopener">Google Play</a>
+    </div>
+    <p class="foot-note">A <a href="/privacy/" hreflang="en">Política de Privacidade</a> e os <a href="/terms/" hreflang="en">Termos de Uso</a> estão em inglês, assim como as páginas de suporte, novidades e guias.</p>
+    <nav class="langs" aria-label="Idioma"><a href="/" lang="en" hreflang="en">English</a><a href="/es/" lang="es" hreflang="es">Español</a><a href="/fr/" lang="fr" hreflang="fr">Français</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/it/" lang="it" hreflang="it">Italiano</a><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR" aria-current="page">Português</a><a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></nav>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var els = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      els.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    els.forEach(function (el) { io.observe(el); });
+  }());
+</script>
+<script>
+  // One FAQ answer open at a time (name="faq" does this natively; this covers older browsers).
+  document.querySelectorAll('details[name="faq"]').forEach(function (d, _, all) {
+    d.addEventListener('toggle', function () {
+      if (d.open) all.forEach(function (o) { if (o !== d) o.open = false; });
+    });
+  });
+</script>
+</body>
+</html>

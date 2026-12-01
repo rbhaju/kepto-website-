@@ -1,0 +1,124 @@
+{
+  "og_locale": "es_ES",
+  "og_image_alt": "Kepto en dos teléfonos junto a las palabras Keep proof of what you bought",
+  "title": "Kepto: escáner de recibos y gestor de garantías para iPhone y Android",
+  "description": "Kepto guarda tus recibos, garantías, facturas y documentos importantes en tu teléfono. Escanea un recibo y recibe un aviso antes de que termine la garantía. Sin cuenta.",
+  "og_title": "Kepto: guarda la prueba de lo que compraste",
+  "dl_title": "Descarga Kepto para iPhone, iPad y Android",
+  "dl_description": "Descarga Kepto, el escáner de recibos y gestor de garantías, desde el App Store o Google Play. Gratis para empezar, con Kepto+ en un solo pago.",
+  "dl_og_title": "Descarga Kepto",
+
+  "nav_label": "Navegación principal",
+  "nav_home": "Inicio",
+  "nav_news": "Novedades",
+  "nav_support": "Ayuda",
+  "nav_privacy": "Privacidad",
+  "nav_terms": "Términos",
+  "foot_delete": "Borrar tus datos",
+  "foot_guides": "Guías",
+  "legal_english": "La <a href=\"/privacy/\" hreflang=\"en\">Política de privacidad</a> y los <a href=\"/terms/\" hreflang=\"en\">Términos de uso</a> están en inglés, igual que las páginas de ayuda, novedades y guías.",
+  "lang_label": "Idioma",
+
+  "apple_small": "Descargar en el",
+  "apple_big": "App Store",
+  "play_small": "Disponible en",
+  "play_big": "Google Play",
+
+  "dot": ".",
+  "decimal": ",",
+
+  "hero_h1": "Guarda la prueba de lo que compraste",
+  "hero_sub": "Un escáner de recibos y gestor de garantías. Cada recibo, garantía, factura y documento importante en un solo lugar, guardado en tu teléfono.",
+  "rank1": "<b>Llegó al puesto 17 en Productividad</b> del App Store de Australia, noviembre de 2026",
+  "rank2": "<b>Más de 3.000 personas</b> ya tienen Kepto+",
+  "platforms": "En iPhone, iPad y Android.",
+  "see_how": "Mira cómo funciona",
+  "scanner_note": "Kepto está completamente en español. Por ahora los recibos se leen en inglés; los demás se pueden escribir a mano.",
+
+  "notif1_time": "ahora",
+  "notif1_title": "Aviso de garantía",
+  "notif1_body": "La garantía de tu reloj inteligente termina en 30 días. Toca para ver el recibo.",
+  "notif2_time": "hace 2 min",
+  "notif2_title": "Renovación cercana",
+  "notif2_body": "StreamBox se renueva en 2 días por A$18.99.",
+  "alt_detect": "Kepto reconoce una factura de la luz escaneada y ofrece hacerle seguimiento",
+  "alt_home": "Kepto en iPhone: la pantalla de inicio con el total de la colección, un anillo de 67 % cubierto y los últimos recibos sobre una barra de pestañas flotante",
+
+  "keeps_kicker": "Garantías",
+  "keeps_h2": "Sabe qué sigue en garantía",
+  "keeps_lede": "Guarda el recibo una vez y Kepto lleva la cuenta atrás de cada garantía. Las facturas, las suscripciones y documentos como tu pasaporte o el permiso de circulación del coche viven al lado, y los widgets de la pantalla de inicio muestran lo que está por terminar, lo que toca pagar o lo único que quieres vigilar.",
+  "items": ["Cafetera espresso", "Lavadora", "Reloj inteligente", "Televisor", "Portátil", "Auriculares", "Nevera", "Cámara"],
+  "stamp": "Cubierto",
+  "years_left": "Quedan {n} años",
+
+  "how_kicker": "Cómo funciona",
+  "how_h2": "De un recibo arrugado a estar cubierto",
+  "steps": [
+    ["Haz una foto al recibo.", "Escanéalo o elige una foto o un PDF. Kepto lo lee en tu teléfono y distingue un recibo de una factura. Empieza a escanear con un toque desde el icono de la app, la pantalla bloqueada o los Ajustes rápidos.", "scan", "Kepto marca en dorado el contorno de un recibo escaneado, con los botones Girar, Limpiar y Usar"],
+    ["Revisa los datos.", "En los recibos impresos en inglés, la tienda, el precio, la fecha y la garantía se rellenan solos. ¿Un recibo o una factura en PDF con varios artículos? Marca los que quieres guardar y cada uno se convierte en su propio recibo.", "split", "Añadiendo una factura con dos artículos: un monitor y un teclado marcados, con la opción de guardar más de uno activada"],
+    ["Olvídate.", "Kepto cuenta los días y te avisa antes de que termine cada garantía, a la hora que elijas. Añade tus propios recordatorios a lo que quieras.", "items", "La lista de artículos con tarjetas completas: cada recibo con el dibujo de su categoría, la tienda, el precio y los días de garantía que quedan"]
+  ],
+
+  "vault_kicker": "Bóveda de documentos",
+  "vault_h2": "Pasaporte, carné de conducir y documentos, bajo llave en Kepto",
+  "vault_lede": "Escanea tus documentos importantes directamente en una bóveda cifrada. Activa el bloqueo de la app para proteger todo Kepto con el mismo cierre.",
+  "vault_ticks": [
+    "Cada página se cifra en tu teléfono antes de ir a ninguna parte",
+    "Solo se abre con Face ID, Touch ID, tu huella o el bloqueo de pantalla",
+    "Se sincroniza a través de tu propio iCloud en iPhone y iPad, siempre cifrada; en Android se queda en el teléfono"
+  ],
+  "alt_vault": "La bóveda de Kepto con tarjetas de foto: una tarjeta sanitaria, un carné de conducir y un pasaporte de ejemplo, cada uno con la vista previa de su primera página y marcado como cifrado",
+
+  "plus_tab": "Sin suscripción",
+  "plus_h2": "Pagas una vez. Tuyo para siempre",
+  "plus_lede": "Kepto es gratis para empezar. Kepto+ es un único pago, no una suscripción. Verás el precio de tu país en el App Store y en Google Play.",
+  "plan_plus": "Recibos, facturas, suscripciones y documentos en la bóveda sin límite",
+  "plan_plus_em": "Pago único",
+  "plan_free": "Kepto",
+  "plan_free_small": "Hasta 25 recibos, un documento en la bóveda, una factura o suscripción",
+  "plan_free_em": "Gratis",
+  "perks": [
+    "La versión gratis incluye todos los temas, avisos de garantía, sincronización, copia y restauración, seguimiento de impuestos e IVA y más de 150 monedas.",
+    "Kepto+ añade una foto en cada recibo. La versión gratis guarda foto en los 5 primeros.",
+    "Exportación de todo tu archivo a PDF y CSV, con rangos de fechas.",
+    "Recordatorios de mantenimiento, estadísticas avanzadas y categorías propias."
+  ],
+
+  "faq_kicker": "Bueno saberlo",
+  "faq_h2": "Lo que la gente pregunta",
+  "faq": [
+    ["¿Mis datos son privados?", "Sí. Kepto no tiene cuentas, ni anuncios, ni rastreo, y ningún servidor de Retriever Labs recibe nunca tus datos. Tus recibos, fotos y documentos se procesan y se guardan en tu dispositivo."],
+    ["¿Cuánto cuesta Kepto?", "Kepto es gratis hasta 25 recibos. Kepto+ es un pago único, no una suscripción, y desbloquea artículos sin límite, foto en cada recibo, documentos sin límite en la bóveda, exportaciones, recordatorios de mantenimiento, categorías propias y estadísticas avanzadas."],
+    ["¿Kepto necesita internet?", "No. El escaneo, la lectura, los recordatorios y todo lo demás funcionan en tu dispositivo, así que Kepto va perfectamente sin conexión. En iPhone, la sincronización con iCloud usa tu conexión cuando la hay. En Android la app no pide ningún permiso de internet."],
+    ["¿Kepto está en Android?", "Sí. Kepto funciona en iPhone, iPad y Android, y lo encuentras en el App Store y en Google Play."],
+    ["Tengo un teléfono nuevo. ¿Recuperaré mis datos?", "Sí, si tenías activada la sincronización con iCloud (iPhone) o la copia en Google (Android). Inicia sesión con el mismo Apple ID o la misma cuenta de Google y tus recibos vuelven. En iPhone y iPad también vuelven los documentos de la bóveda, porque se sincronizan con iCloud. En Android la bóveda se queda en el teléfono antiguo."],
+    ["¿Puedo recuperar los documentos de la bóveda si pierdo el teléfono?", "En iPhone y iPad, sí, mientras la sincronización con iCloud esté activada: los escaneos de la bóveda se sincronizan solos, cifrados en tu dispositivo antes de ir a tu propio iCloud, con la clave guardada en tu Llavero de iCloud, y vuelven en un dispositivo nuevo con el mismo Apple ID. En Android la bóveda se queda en el teléfono y nunca se incluye en una copia, así que si pierdes el teléfono los documentos no se pueden recuperar, ni por ti ni por nosotros. Lo mismo pasa con los escaneos que nunca se sincronizaron en un iPhone con la sincronización de iCloud desactivada. Guarda tu propia copia de lo importante; puedes compartir o descargar cualquier documento desde la bóveda."]
+  ],
+  "faq_more": "Más respuestas en la página de ayuda (en inglés) →",
+
+  "maker_kicker": "Quién hace Kepto",
+  "maker_h2": "Nació después de perder los recibos",
+  "alt_rohan": "Rohan, el creador de Kepto, sonriendo con una sudadera en un pasillo de ladrillo y madera tallada",
+  "story_before": [
+    "Soy Rohan, de Retriever Labs, y he creado Kepto. Viví ocho años en Sídney y trabajé en informática, también en NSW Ambulance. Cuando llegó el momento de volver a casa, a Katmandú, tuve que vender casi todo lo que tenía, y ahí fue cuando los recibos desaparecieron: unos borrados del correo, otros perdidos al cambiar de teléfono, otros eliminados para liberar espacio. Una época estresante se volvió todavía más difícil.",
+    "Busqué una app para guardar recibos y seguir garantías, y todas tenían los mismos tres problemas:"
+  ],
+  "gripes": [
+    ["Unos 40 dólares al año.", "Una suscripción para guardar unos cuantos recibos, en una app que quizá abras dos veces al año."],
+    ["Primero, regístrate.", "Una cuenta antes de poder hacer nada."],
+    ["Tus datos en sus servidores.", "Qué compraste, dónde, cuándo y por cuánto. Es un retrato detallado de la vida de alguien, y entregarlo no me parecía bien."]
+  ],
+  "story_after": "Así que hice la app que yo quería: pagas una vez, sin cuenta, y todo se queda en tu teléfono. Empecé Kepto en Sídney y lo sigo construyendo desde Nepal.",
+  "trust_b": "No tienes que fiarte de dónde estoy yo.",
+  "trust_p": "No hay cuenta ni registro, y tus recibos se quedan en tu teléfono y en tu propia copia de iCloud o de Google. No tengo un servidor que los guarde, así que no hay nada tuyo que yo pueda ver.",
+
+  "news_label": "Entérate de las novedades de Kepto",
+  "news_join": "Suscribirme",
+  "news_note": "Un correo breve, en inglés, unas pocas veces al año. Nada más.",
+  "news_past": "Novedades anteriores",
+
+  "dl_h1": "Descarga Kepto",
+  "dl_sub": "Guarda la prueba de lo que compraste. Elige abajo la tienda de tu teléfono.",
+  "dl_note": "Pago único. Sin suscripción. Sin rastreo.",
+  "dl_learn_more": "Conoce Kepto"
+}

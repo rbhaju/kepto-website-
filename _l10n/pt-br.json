@@ -1,0 +1,124 @@
+{
+  "og_locale": "pt_BR",
+  "og_image_alt": "Kepto em dois celulares ao lado das palavras Keep proof of what you bought",
+  "title": "Kepto: scanner de recibos e controle de garantias para iPhone e Android",
+  "description": "O Kepto guarda todos os recibos, garantias, contas e documentos importantes no seu celular. Digitalize um recibo e receba um lembrete antes de a garantia acabar. Sem conta.",
+  "og_title": "Kepto: guarde a prova do que você comprou",
+  "dl_title": "Baixe o Kepto para iPhone, iPad e Android",
+  "dl_description": "Baixe o Kepto, o scanner de recibos e controle de garantias, na App Store ou no Google Play. Grátis para começar, com o Kepto+ em uma compra única.",
+  "dl_og_title": "Baixe o Kepto",
+
+  "nav_label": "Navegação principal",
+  "nav_home": "Início",
+  "nav_news": "Novidades",
+  "nav_support": "Suporte",
+  "nav_privacy": "Privacidade",
+  "nav_terms": "Termos",
+  "foot_delete": "Apagar seus dados",
+  "foot_guides": "Guias",
+  "legal_english": "A <a href=\"/privacy/\" hreflang=\"en\">Política de Privacidade</a> e os <a href=\"/terms/\" hreflang=\"en\">Termos de Uso</a> estão em inglês, assim como as páginas de suporte, novidades e guias.",
+  "lang_label": "Idioma",
+
+  "apple_small": "Baixar na",
+  "apple_big": "App Store",
+  "play_small": "Disponível no",
+  "play_big": "Google Play",
+
+  "dot": ".",
+  "decimal": ",",
+
+  "hero_h1": "Guarde a prova do que você comprou",
+  "hero_sub": "Um scanner de recibos e controle de garantias. Todos os recibos, garantias, contas e documentos importantes em um só lugar, guardados no seu celular.",
+  "rank1": "<b>Chegou ao 17º lugar em Produtividade</b> na App Store da Austrália, novembro de 2026",
+  "rank2": "<b>Mais de 3.000 pessoas</b> já desbloquearam o Kepto+",
+  "platforms": "No iPhone, iPad e Android.",
+  "see_how": "Veja como funciona",
+  "scanner_note": "O Kepto está todo em português. Por enquanto os recibos são lidos em inglês; os outros podem ser digitados.",
+
+  "notif1_time": "agora",
+  "notif1_title": "Aviso de garantia",
+  "notif1_body": "A garantia do seu smartwatch acaba em 30 dias. Toque para ver o recibo.",
+  "notif2_time": "há 2 min",
+  "notif2_title": "Renovação próxima",
+  "notif2_body": "O StreamBox renova em 2 dias por A$ 18,99.",
+  "alt_detect": "O Kepto reconhecendo uma conta de luz digitalizada e oferecendo acompanhá-la",
+  "alt_home": "O Kepto no iPhone: a tela inicial com o total da coleção, um anel de 67% coberto e os recibos mais recentes acima de uma barra de abas flutuante",
+
+  "keeps_kicker": "Garantias",
+  "keeps_h2": "Saiba o que ainda tem garantia",
+  "keeps_lede": "Guarde o recibo uma vez e o Kepto faz a contagem regressiva de cada garantia. Contas, assinaturas e documentos como o passaporte e o documento do carro ficam ao lado, e os widgets da tela inicial mostram o que está acabando, o que vence ou aquela única coisa que você quer acompanhar.",
+  "items": ["Máquina de espresso", "Máquina de lavar", "Smartwatch", "Televisão", "Notebook", "Fones de ouvido", "Geladeira", "Câmera"],
+  "stamp": "Coberto",
+  "years_left": "Faltam {n} anos",
+
+  "how_kicker": "Como funciona",
+  "how_h2": "Do recibo amassado à garantia em dia",
+  "steps": [
+    ["Fotografe o recibo.", "Digitalize, ou escolha uma foto ou um PDF. O Kepto lê no seu celular e sabe diferenciar um recibo de uma conta. Comece a digitalizar com um toque pelo ícone do app, pela tela bloqueada ou pelas Configurações rápidas.", "scan", "O Kepto contornando em dourado um recibo digitalizado, com os botões Girar, Limpar e Usar"],
+    ["Confira os detalhes.", "Nos recibos impressos em inglês, loja, preço, data e garantia são preenchidos para você. Um recibo ou nota fiscal em PDF com vários itens? Marque os que quer guardar e cada um vira um recibo separado.", "split", "Adicionando uma nota com dois itens: um monitor e um teclado marcados, com a opção de salvar mais de um ligada"],
+    ["Pode esquecer.", "O Kepto conta os dias e avisa antes de cada garantia acabar, no horário que você escolher. Adicione seus próprios lembretes a qualquer coisa.", "items", "A lista de itens com cartões completos: cada recibo com o desenho da categoria, a loja, o preço e os dias de garantia que faltam"]
+  ],
+
+  "vault_kicker": "Cofre de documentos",
+  "vault_h2": "Passaporte, CNH e documentos, trancados no Kepto",
+  "vault_lede": "Digitalize documentos importantes direto para um cofre criptografado. Ative o bloqueio do app para deixar todo o Kepto atrás da mesma tranca.",
+  "vault_ticks": [
+    "Cada página é criptografada no seu celular antes de ir para qualquer lugar",
+    "Só abre com Face ID, Touch ID, sua digital ou o bloqueio de tela",
+    "Sincroniza pelo seu próprio iCloud no iPhone e iPad, ainda criptografado; no Android fica no celular"
+  ],
+  "alt_vault": "O cofre do Kepto com cartões de foto: um cartão de saúde, uma carteira de motorista e um passaporte de exemplo, cada um com a prévia da primeira página e marcado como criptografado",
+
+  "plus_tab": "Sem assinatura",
+  "plus_h2": "Pague uma vez. Seu para sempre",
+  "plus_lede": "O Kepto é grátis para começar. O Kepto+ é uma compra única, não uma assinatura. O preço do seu país aparece na App Store e no Google Play.",
+  "plan_plus": "Recibos, contas, assinaturas e documentos no cofre sem limite",
+  "plan_plus_em": "Compra única",
+  "plan_free": "Kepto",
+  "plan_free_small": "Até 25 recibos, um documento no cofre, uma conta ou assinatura",
+  "plan_free_em": "Grátis",
+  "perks": [
+    "A versão grátis inclui todos os temas, avisos de garantia, sincronização, backup e restauração, controle de impostos e mais de 150 moedas.",
+    "O Kepto+ adiciona uma foto em cada recibo. A versão grátis guarda foto nos 5 primeiros.",
+    "Exportação de todo o seu arquivo em PDF e CSV, com períodos de datas.",
+    "Lembretes de manutenção, estatísticas avançadas e categorias personalizadas."
+  ],
+
+  "faq_kicker": "Bom saber",
+  "faq_h2": "O que as pessoas perguntam",
+  "faq": [
+    ["Meus dados são privados?", "Sim. O Kepto não tem conta, anúncios nem rastreamento, e nenhum servidor da Retriever Labs recebe seus dados. Seus recibos, fotos e documentos são processados e guardados no seu aparelho."],
+    ["Quanto custa o Kepto?", "O Kepto é grátis para até 25 recibos. O Kepto+ é uma compra única, não uma assinatura, e libera itens ilimitados, foto em cada recibo, documentos ilimitados no cofre, exportações, lembretes de manutenção, categorias personalizadas e estatísticas avançadas."],
+    ["O Kepto precisa de internet?", "Não. A digitalização, a leitura, os lembretes e todo o resto rodam no seu aparelho, então o Kepto funciona totalmente offline. No iPhone, a sincronização do iCloud usa sua conexão quando ela está disponível. No Android, o app não pede nenhuma permissão de internet."],
+    ["O Kepto tem para Android?", "Sim. O Kepto roda no iPhone, iPad e Android, e você encontra na App Store e no Google Play."],
+    ["Troquei de celular. Meus dados voltam?", "Sim, se a sincronização do iCloud (iPhone) ou o backup no Google (Android) estava ligado. Entre com o mesmo ID Apple ou a mesma conta Google e seus recibos voltam. No iPhone e iPad, os documentos do cofre também voltam, porque sincronizam com o iCloud. No Android, o cofre fica no celular antigo."],
+    ["Consigo recuperar os documentos do cofre se perder o celular?", "No iPhone e iPad, sim, enquanto a sincronização do iCloud estiver ligada: os documentos do cofre sincronizam sozinhos, criptografados no seu aparelho antes de irem para o seu próprio iCloud, com a chave guardada nas Chaves do iCloud, e voltam em um aparelho novo com o mesmo ID Apple. No Android, o cofre fica no celular e nunca entra em backup, então se o celular for perdido os documentos não podem ser recuperados, nem por você nem por nós. O mesmo vale para documentos que nunca sincronizaram em um iPhone com a sincronização do iCloud desligada. Guarde sua própria cópia do que é importante; você pode compartilhar ou baixar qualquer documento do cofre."]
+  ],
+  "faq_more": "Mais respostas na página de suporte (em inglês) →",
+
+  "maker_kicker": "Quem faz o Kepto",
+  "maker_h2": "Criado depois de perder os recibos",
+  "alt_rohan": "Rohan, que faz o Kepto, sorrindo de moletom em uma passarela de tijolos e madeira entalhada",
+  "story_before": [
+    "Sou o Rohan, da Retriever Labs, e criei o Kepto. Morei oito anos em Sydney e trabalhei com TI, inclusive na NSW Ambulance. Quando chegou a hora de voltar para casa, em Katmandu, precisei vender quase tudo o que tinha, e foi aí que os recibos sumiram: alguns apagados do meu e-mail, outros perdidos ao trocar de celular, outros apagados para liberar espaço. Uma fase que já era estressante ficou ainda mais difícil.",
+    "Procurei um app para guardar recibos e acompanhar garantias, e todos tinham os mesmos três problemas:"
+  ],
+  "gripes": [
+    ["Uns 40 dólares por ano.", "Uma assinatura para guardar alguns recibos, em um app que você talvez abra duas vezes por ano."],
+    ["Cadastre-se primeiro.", "Uma conta antes de poder fazer qualquer coisa."],
+    ["Seus dados nos servidores deles.", "O que você comprou, onde, quando e por quanto. É um retrato detalhado da vida de alguém, e entregar isso não parecia certo."]
+  ],
+  "story_after": "Então criei o app que eu queria: pague uma vez, sem conta, e tudo fica no seu celular. Comecei o Kepto em Sydney e continuo desenvolvendo do Nepal.",
+  "trust_b": "Você não precisa confiar em onde eu estou.",
+  "trust_p": "Não há conta nem cadastro, e seus recibos ficam no seu celular e no seu próprio backup do iCloud ou do Google. Não tenho servidor que guarde esses dados, então não há nada seu para eu ver.",
+
+  "news_label": "Fique sabendo das novidades do Kepto",
+  "news_join": "Inscrever",
+  "news_note": "Um e-mail curto, em inglês, algumas vezes por ano. Nada mais.",
+  "news_past": "Novidades anteriores",
+
+  "dl_h1": "Baixe o Kepto",
+  "dl_sub": "Guarde a prova do que você comprou. Escolha abaixo a loja do seu celular.",
+  "dl_note": "Compra única. Sem assinatura. Sem rastreamento.",
+  "dl_learn_more": "Conheça o Kepto"
+}

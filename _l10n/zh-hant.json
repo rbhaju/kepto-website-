@@ -1,0 +1,124 @@
+{
+  "og_locale": "zh_TW",
+  "og_image_alt": "兩支手機上的 Kepto，旁邊是 Keep proof of what you bought 字樣",
+  "title": "Kepto：iPhone 與 Android 的收據掃描與保固管理 App",
+  "description": "Kepto 把每張收據、每份保固、帳單和重要證件都保存在你的手機上。掃描一張收據，保固到期前就會提醒你。不需要帳號。",
+  "og_title": "Kepto：留好你買過東西的憑證",
+  "dl_title": "下載 Kepto（iPhone、iPad 與 Android）",
+  "dl_description": "從 App Store 或 Google Play 下載收據掃描與保固管理 App Kepto。免費開始使用，Kepto+ 一次買斷。",
+  "dl_og_title": "下載 Kepto",
+
+  "nav_label": "主選單",
+  "nav_home": "首頁",
+  "nav_news": "消息",
+  "nav_support": "支援",
+  "nav_privacy": "隱私",
+  "nav_terms": "條款",
+  "foot_delete": "刪除你的資料",
+  "foot_guides": "指南",
+  "legal_english": "<a href=\"/privacy/\" hreflang=\"en\">隱私權政策</a>與<a href=\"/terms/\" hreflang=\"en\">使用條款</a>僅提供英文版，支援、消息和指南頁面也是英文。",
+  "lang_label": "語言",
+
+  "apple_small": "下載於",
+  "apple_big": "App Store",
+  "play_small": "立即下載",
+  "play_big": "Google Play",
+
+  "dot": "",
+  "decimal": ".",
+
+  "hero_h1": "買過的東西，憑證都留好",
+  "hero_sub": "收據掃描與保固管理 App。每張收據、每份保固、帳單和重要證件都放在同一個地方，保存在你的手機上。",
+  "rank1": "<b>曾登上澳洲 App Store 生產力類第 17 名</b>，2026 年 11 月",
+  "rank2": "<b>超過 3,000 人</b>已解鎖 Kepto+",
+  "platforms": "支援 iPhone、iPad 和 Android。",
+  "see_how": "看看怎麼用",
+  "scanner_note": "Kepto 已完整支援繁體中文。目前收據以英文讀取，其他語言可手動輸入。",
+
+  "notif1_time": "現在",
+  "notif1_title": "保固提醒",
+  "notif1_body": "你的智慧手錶保固再 30 天到期。點一下查看收據。",
+  "notif2_time": "2 分鐘前",
+  "notif2_title": "即將續訂",
+  "notif2_body": "StreamBox 將在 2 天後以 A$18.99 續訂。",
+  "alt_detect": "Kepto 認出掃描的電費帳單，並詢問是否追蹤",
+  "alt_home": "iPhone 上的 Kepto：首頁顯示收藏總額、67% 保固中的圓環和最近的收據，下方是浮動標籤列",
+
+  "keeps_kicker": "保固",
+  "keeps_h2": "哪些還在保固，一看就知道",
+  "keeps_lede": "收據存一次，Kepto 就幫每份保固倒數。帳單、訂閱，以及護照、行照等證件都放在旁邊；主畫面小工具會顯示即將到期的、該繳費的，或你想盯著的那一項。",
+  "items": ["義式咖啡機", "洗衣機", "智慧手錶", "電視", "筆記型電腦", "耳機", "冰箱", "相機"],
+  "stamp": "保固中",
+  "years_left": "剩 {n} 年",
+
+  "how_kicker": "使用方式",
+  "how_h2": "從皺巴巴的收據到安心保固",
+  "steps": [
+    ["拍下收據。", "掃描收據，或選擇照片或 PDF。Kepto 在你的手機上讀取，還能分辨收據和帳單。從 App 圖示、鎖定畫面或快速設定，點一下就能開始掃描。", "scan", "Kepto 用金色框出掃描的收據，下方有旋轉、清理和使用按鈕"],
+    ["確認資料。", "以英文印製的收據，店家、價格、日期和保固都會自動填好。一張收據或 PDF 發票上有好幾件商品？勾選要保留的，每一件都會變成獨立的收據。", "split", "正在新增一張有兩件商品的發票：螢幕和鍵盤都已勾選，「儲存多筆」已開啟"],
+    ["接著就不用管了。", "Kepto 幫你數日子，在每份保固到期前、在你選的時間提醒你。任何東西都能加上你自己的提醒。", "items", "完整卡片樣式的項目清單：每張收據都有類別插圖、店家、價格和剩餘保固天數"]
+  ],
+
+  "vault_kicker": "證件保險箱",
+  "vault_h2": "護照、駕照和證件，鎖在 Kepto 裡",
+  "vault_lede": "把重要證件直接掃描進加密的保險箱。再開啟 App 鎖定，整個 Kepto 都由同一道鎖保護。",
+  "vault_ticks": [
+    "每一頁在離開手機之前，都先在手機上加密",
+    "只能用 Face ID、Touch ID、指紋或螢幕鎖定開啟",
+    "在 iPhone 和 iPad 上透過你自己的 iCloud 同步，全程加密；在 Android 上只留在手機裡"
+  ],
+  "alt_vault": "照片卡片樣式的 Kepto 保險箱：範例健保卡、駕照和護照，各附第一頁預覽並標示已加密",
+
+  "plus_tab": "不是訂閱",
+  "plus_h2": "付一次，永遠是你的",
+  "plus_lede": "Kepto 可以免費開始使用。Kepto+ 是一次買斷，不是訂閱。你所在地區的價格會顯示在 App Store 和 Google Play。",
+  "plan_plus": "收據、帳單、訂閱和保險箱文件都沒有上限",
+  "plan_plus_em": "一次買斷",
+  "plan_free": "Kepto",
+  "plan_free_small": "最多 25 張收據、1 份保險箱文件、1 筆帳單或訂閱",
+  "plan_free_em": "免費",
+  "perks": [
+    "免費版就包含所有主題、保固提醒、同步、備份與回復、稅金和 GST 記錄，以及 150 多種貨幣。",
+    "Kepto+ 讓每張收據都能附照片。免費版前 5 張可附照片。",
+    "整個檔案可匯出為 PDF 和 CSV，也能指定日期範圍。",
+    "保養提醒、進階統計和自訂類別。"
+  ],
+
+  "faq_kicker": "值得知道",
+  "faq_h2": "大家常問的問題",
+  "faq": [
+    ["我的資料是私密的嗎？", "是的。Kepto 沒有帳號、沒有廣告、沒有追蹤，Retriever Labs 的伺服器也從不接收你的資料。你的收據、照片和證件都在你的裝置上處理和保存。"],
+    ["Kepto 多少錢？", "25 張收據以內免費。Kepto+ 是一次買斷，不是訂閱，可解鎖項目數量無上限、每張收據附照片、保險箱文件無上限、匯出、保養提醒、自訂類別和進階統計。"],
+    ["Kepto 需要網路嗎？", "不需要。掃描、辨識、提醒和其他所有功能都在你的裝置上執行，所以 Kepto 可以完全離線使用。在 iPhone 上，iCloud 同步會在有網路時使用你的連線。在 Android 上，App 完全不要求網路權限。"],
+    ["Kepto 有 Android 版嗎？", "有。Kepto 可在 iPhone、iPad 和 Android 上使用，App Store 和 Google Play 都找得到。"],
+    ["我換了新手機，資料會回來嗎？", "會，前提是之前開啟了 iCloud 同步（iPhone）或備份到 Google（Android）。用同一個 Apple ID 或 Google 帳號登入，你的收據就會回來。在 iPhone 和 iPad 上，保險箱裡的文件也會隨 iCloud 同步一起回來。在 Android 上，保險箱會留在舊手機上。"],
+    ["手機掉了，保險箱裡的文件還能找回嗎？", "在 iPhone 和 iPad 上，只要開啟了 iCloud 同步就可以：保險箱的掃描檔會自動同步，先在你的裝置上加密，再進入你自己的 iCloud，金鑰保存在你的 iCloud 鑰匙圈中，用同一個 Apple ID 登入新裝置就能找回。在 Android 上，保險箱只留在手機裡，從不備份，所以手機掉了，文件就無法復原，你和我們都做不到。在關閉 iCloud 同步的 iPhone 上，從未同步過的掃描檔也一樣。重要的東西請自己另外保存一份；保險箱裡的任何文件都可以分享或下載。"]
+  ],
+  "faq_more": "在支援頁面查看更多解答（英文） →",
+
+  "maker_kicker": "誰在做 Kepto",
+  "maker_h2": "弄丟了收據，才有了它",
+  "alt_rohan": "Kepto 的開發者 Rohan，穿著帽 T，在磚砌和木雕的走廊上微笑",
+  "story_before": [
+    "我是 Retriever Labs 的 Rohan，Kepto 是我做的。我在雪梨住了八年，從事 IT 工作，其中包括在 NSW Ambulance。要搬回加德滿都老家時，我幾乎得把所有東西都賣掉，這時才發現收據不見了：有的從信箱裡刪掉了，有的換手機時弄丟了，有的為了騰出空間被清掉了。本來就很有壓力的一段日子，變得更難熬。",
+    "我找過保存收據、追蹤保固的 App，每一個都有同樣的三個問題："
+  ],
+  "gripes": [
+    ["每年約 $40。", "只為了存幾張收據就要訂閱，而這個 App 你一年可能只會打開兩次。"],
+    ["先註冊。", "什麼都還沒做，就得先建立帳號。"],
+    ["你的資料在他們的伺服器上。", "你買了什麼、在哪裡買、什麼時候買、花了多少錢。這是一個人生活的詳細寫照，把它交出去，我覺得不對。"]
+  ],
+  "story_after": "所以我做了一個自己想要的 App：付一次，不需要帳號，所有東西都留在你的手機上。Kepto 從雪梨起步，我現在在尼泊爾繼續開發它。",
+  "trust_b": "你不必相信我身在何處。",
+  "trust_p": "沒有帳號，也不用註冊，你的收據只在你的手機上，以及你自己的 iCloud 或 Google 備份裡。我沒有存放這些資料的伺服器，所以你的任何東西我都看不到。",
+
+  "news_label": "掌握 Kepto 的最新消息",
+  "news_join": "加入",
+  "news_note": "每年幾封簡短的英文電子郵件，其他什麼都不寄。",
+  "news_past": "過去的消息",
+
+  "dl_h1": "下載 Kepto",
+  "dl_sub": "買過的東西，憑證都留好。請在下方選擇你手機的應用程式商店。",
+  "dl_note": "一次買斷。不是訂閱。沒有追蹤。",
+  "dl_learn_more": "認識 Kepto"
+}

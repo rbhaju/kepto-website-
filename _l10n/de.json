@@ -1,0 +1,124 @@
+{
+  "og_locale": "de_DE",
+  "og_image_alt": "Kepto auf zwei Handys neben den Worten Keep proof of what you bought",
+  "title": "Kepto: Beleg-Scanner und Garantie-Tracker für iPhone und Android",
+  "description": "Kepto bewahrt jeden Beleg, jede Garantie, Rechnung und jedes wichtige Dokument auf deinem Handy auf. Beleg scannen, Erinnerung vor Garantieende bekommen. Ohne Konto.",
+  "og_title": "Kepto: der Nachweis für alles, was du kaufst",
+  "dl_title": "Kepto für iPhone, iPad und Android laden",
+  "dl_description": "Lade Kepto, den Beleg-Scanner und Garantie-Tracker, im App Store oder bei Google Play. Kostenlos zum Start, Kepto+ als Einmalkauf.",
+  "dl_og_title": "Kepto laden",
+
+  "nav_label": "Hauptnavigation",
+  "nav_home": "Start",
+  "nav_news": "News",
+  "nav_support": "Hilfe",
+  "nav_privacy": "Datenschutz",
+  "nav_terms": "AGB",
+  "foot_delete": "Deine Daten löschen",
+  "foot_guides": "Ratgeber",
+  "legal_english": "<a href=\"/privacy/\" hreflang=\"en\">Datenschutzerklärung</a> und <a href=\"/terms/\" hreflang=\"en\">Nutzungsbedingungen</a> gibt es nur auf Englisch, ebenso die Hilfe, die News und die Ratgeber.",
+  "lang_label": "Sprache",
+
+  "apple_small": "Laden im",
+  "apple_big": "App Store",
+  "play_small": "Jetzt bei",
+  "play_big": "Google Play",
+
+  "dot": ".",
+  "decimal": ",",
+
+  "hero_h1": "Der Nachweis für alles, was du kaufst",
+  "hero_sub": "Ein Beleg-Scanner und Garantie-Tracker. Jeder Beleg, jede Garantie, Rechnung und jedes wichtige Dokument an einem Ort, auf deinem Handy.",
+  "rank1": "<b>Platz 17 in Produktivität</b> im australischen App Store, November 2026",
+  "rank2": "<b>Über 3.000 Menschen</b> haben Kepto+ freigeschaltet",
+  "platforms": "Für iPhone, iPad und Android.",
+  "see_how": "So funktioniert es",
+  "scanner_note": "Kepto ist komplett auf Deutsch. Belege werden vorerst auf Englisch gelesen; andere kannst du eintippen.",
+
+  "notif1_time": "jetzt",
+  "notif1_title": "Garantie-Hinweis",
+  "notif1_body": "Die Garantie deiner Smartwatch endet in 30 Tagen. Tippe, um den Beleg zu sehen.",
+  "notif2_time": "vor 2 Min.",
+  "notif2_title": "Verlängerung steht an",
+  "notif2_body": "StreamBox verlängert sich in 2 Tagen für 18,99 A$.",
+  "alt_detect": "Kepto erkennt eine gescannte Stromrechnung und bietet an, sie zu verfolgen",
+  "alt_home": "Kepto auf dem iPhone: der Startbildschirm mit der Gesamtsumme, einem Ring bei 67 % abgedeckt und den neuesten Belegen über einer schwebenden Tab-Leiste",
+
+  "keeps_kicker": "Garantien",
+  "keeps_h2": "Wissen, was noch Garantie hat",
+  "keeps_lede": "Leg den Beleg einmal ab, und Kepto zählt jede Garantie herunter. Rechnungen, Abos und Dokumente wie dein Reisepass oder der Fahrzeugschein liegen gleich daneben, und Widgets auf dem Home-Bildschirm zeigen, was bald endet, was fällig ist, oder das eine, das du im Blick behalten willst.",
+  "items": ["Espressomaschine", "Waschmaschine", "Smartwatch", "Fernseher", "Laptop", "Kopfhörer", "Kühlschrank", "Kamera"],
+  "stamp": "Abgedeckt",
+  "years_left": "Noch {n} Jahre",
+
+  "how_kicker": "So funktioniert es",
+  "how_h2": "Vom zerknitterten Beleg zur sicheren Garantie",
+  "steps": [
+    ["Beleg fotografieren.", "Scanne ihn oder wähle ein Foto oder PDF. Kepto liest ihn auf deinem Handy und erkennt, ob es ein Beleg oder eine Rechnung ist. Starte einen Scan mit einem Tipp über das App-Symbol, den Sperrbildschirm oder die Schnelleinstellungen.", "scan", "Kepto umrandet einen gescannten Beleg in Gold, mit den Tasten Drehen, Bereinigen und Verwenden"],
+    ["Details prüfen.", "Bei Belegen, die auf Englisch gedruckt sind, werden Geschäft, Preis, Datum und Garantie für dich ausgefüllt. Ein Beleg oder eine PDF-Rechnung mit mehreren Artikeln? Hak die an, die du behalten willst, und jeder wird zu einem eigenen Beleg.", "split", "Eine Rechnung mit zwei Artikeln wird hinzugefügt: Monitor und Tastatur sind angehakt, Mehrere speichern ist eingeschaltet"],
+    ["Vergiss es einfach.", "Kepto zählt die Tage und erinnert dich vor dem Ende jeder Garantie, zu der Uhrzeit, die du wählst. Eigene Erinnerungen kannst du zu allem hinzufügen.", "items", "Die Artikelliste im Look mit ganzen Karten: jeder Beleg mit seiner Kategorie-Zeichnung, Geschäft, Preis und den verbleibenden Garantietagen"]
+  ],
+
+  "vault_kicker": "Dokumententresor",
+  "vault_h2": "Reisepass, Führerschein und Ausweise, sicher in Kepto",
+  "vault_lede": "Scanne wichtige Dokumente direkt in einen verschlüsselten Tresor. Mit der App-Sperre liegt ganz Kepto hinter derselben Sperre.",
+  "vault_ticks": [
+    "Jede Seite wird auf deinem Handy verschlüsselt, bevor sie irgendwohin geht",
+    "Öffnet sich nur mit Face ID, Touch ID, deinem Fingerabdruck oder deiner Displaysperre",
+    "Synchronisiert über deine eigene iCloud auf iPhone und iPad, weiterhin verschlüsselt; auf Android bleibt er auf dem Handy"
+  ],
+  "alt_vault": "Der Kepto-Tresor im Look mit Fotokarten: Beispiele für Gesundheitskarte, Führerschein und Reisepass, jeweils mit Vorschau der ersten Seite und als verschlüsselt markiert",
+
+  "plus_tab": "Kein Abo",
+  "plus_h2": "Einmal zahlen. Für immer deins",
+  "plus_lede": "Kepto ist kostenlos zum Start. Kepto+ ist ein einmaliger Kauf, kein Abo. Den Preis für dein Land siehst du im App Store und bei Google Play.",
+  "plan_plus": "Unbegrenzt Belege, Rechnungen, Abos und Dokumente im Tresor",
+  "plan_plus_em": "Einmalkauf",
+  "plan_free": "Kepto",
+  "plan_free_small": "Bis zu 25 Belege, ein Dokument im Tresor, eine Rechnung oder ein Abo",
+  "plan_free_em": "Gratis",
+  "perks": [
+    "Kostenlos dabei: alle Designs, Garantie-Erinnerungen, Sync, Sicherung und Wiederherstellung, Steuer- und MwSt.-Erfassung und über 150 Währungen.",
+    "Kepto+ bringt ein Foto zu jedem Beleg. Kostenlos gibt es ein Foto bei den ersten 5.",
+    "PDF- und CSV-Exporte deines ganzen Archivs, mit Zeiträumen.",
+    "Wartungserinnerungen, erweiterte Statistik und eigene Kategorien."
+  ],
+
+  "faq_kicker": "Gut zu wissen",
+  "faq_h2": "Was Leute oft fragen",
+  "faq": [
+    ["Sind meine Daten privat?", "Ja. Kepto hat kein Konto, keine Werbung und kein Tracking, und kein Server von Retriever Labs bekommt jemals deine Daten. Deine Belege, Fotos und Dokumente werden auf deinem Gerät verarbeitet und gespeichert."],
+    ["Was kostet Kepto?", "Kepto ist bis 25 Belege kostenlos. Kepto+ ist ein einmaliger Kauf, kein Abo, und schaltet unbegrenzt viele Artikel frei, ein Foto bei jedem Beleg, unbegrenzt viele Dokumente im Tresor, Exporte, Wartungserinnerungen, eigene Kategorien und erweiterte Statistik."],
+    ["Braucht Kepto Internet?", "Nein. Scannen, Auslesen, Erinnerungen und alles andere laufen auf deinem Gerät, deshalb funktioniert Kepto komplett offline. Auf dem iPhone nutzt iCloud-Sync deine Verbindung, wenn sie da ist. Auf Android fragt die App überhaupt keine Internet-Berechtigung an."],
+    ["Gibt es Kepto für Android?", "Ja. Kepto läuft auf iPhone, iPad und Android, du findest es im App Store und bei Google Play."],
+    ["Ich habe ein neues Handy. Kommen meine Daten zurück?", "Ja, wenn iCloud-Sync (iPhone) oder Sicherung bei Google (Android) eingeschaltet war. Melde dich mit derselben Apple-ID oder demselben Google-Konto an, und deine Belege sind wieder da. Auf iPhone und iPad kommen auch die Dokumente im Tresor zurück, weil sie mit iCloud-Sync synchronisiert werden. Auf Android bleibt der Tresor auf dem alten Handy."],
+    ["Bekomme ich meine Tresor-Dokumente zurück, wenn ich mein Handy verliere?", "Auf iPhone und iPad ja, solange iCloud-Sync eingeschaltet ist: Tresor-Scans werden automatisch synchronisiert, auf deinem Gerät verschlüsselt, bevor sie in deine eigene iCloud gehen, mit dem Schlüssel in deinem iCloud-Schlüsselbund, und sie kommen auf einem neuen Gerät mit derselben Apple-ID zurück. Auf Android bleibt der Tresor auf dem Handy und wird nie gesichert. Geht das Handy verloren, lassen sich die Dokumente nicht wiederherstellen, weder von dir noch von uns. Das gilt auch für Scans, die auf einem iPhone mit ausgeschaltetem iCloud-Sync nie synchronisiert wurden. Bewahre eine eigene Kopie von allem Wichtigen auf; du kannst jedes Dokument aus dem Tresor teilen oder herunterladen."]
+  ],
+  "faq_more": "Mehr Antworten auf der Hilfeseite (auf Englisch) →",
+
+  "maker_kicker": "Wer Kepto macht",
+  "maker_h2": "Entstanden, nachdem die Belege weg waren",
+  "alt_rohan": "Rohan, der Kepto macht, lächelnd im Hoodie auf einem Gang aus Ziegeln und geschnitztem Holz",
+  "story_before": [
+    "Ich bin Rohan von Retriever Labs, und ich habe Kepto gemacht. Ich habe acht Jahre in Sydney gelebt und in der IT gearbeitet, unter anderem bei NSW Ambulance. Als es Zeit war, nach Kathmandu zurückzugehen, musste ich fast alles verkaufen, was ich besaß, und genau da fehlten die Belege: manche aus meinen E-Mails gelöscht, manche beim Handywechsel verloren, manche gelöscht, um Speicher frei zu machen. Eine stressige Zeit wurde dadurch noch schwerer.",
+    "Ich habe nach einer App gesucht, um Belege aufzubewahren und Garantien zu verfolgen, und alle hatten dieselben drei Probleme:"
+  ],
+  "gripes": [
+    ["Rund 40 Dollar im Jahr.", "Ein Abo, um ein paar Belege zu speichern, in einer App, die man vielleicht zweimal im Jahr öffnet."],
+    ["Erst registrieren.", "Ein Konto, bevor man überhaupt etwas tun kann."],
+    ["Deine Daten auf ihren Servern.", "Was du gekauft hast, wo, wann und für wie viel. Das ist ein genaues Bild von jemandes Leben, und es aus der Hand zu geben, fühlte sich falsch an."]
+  ],
+  "story_after": "Also habe ich die App gebaut, die ich selbst wollte: einmal zahlen, kein Konto, und alles bleibt auf deinem Handy. Angefangen habe ich Kepto in Sydney, weiterentwickelt wird es in Nepal.",
+  "trust_b": "Du musst nicht darauf vertrauen, wo ich bin.",
+  "trust_p": "Es gibt kein Konto und keine Anmeldung, und deine Belege bleiben auf deinem Handy und in deiner eigenen iCloud- oder Google-Sicherung. Ich betreibe keinen Server, der sie speichert, also gibt es nichts von dir, das ich sehen könnte.",
+
+  "news_label": "Erfahre, was es Neues bei Kepto gibt",
+  "news_join": "Anmelden",
+  "news_note": "Eine kurze E-Mail auf Englisch, ein paar Mal im Jahr. Sonst nichts.",
+  "news_past": "Frühere Updates",
+
+  "dl_h1": "Kepto laden",
+  "dl_sub": "Der Nachweis für alles, was du kaufst. Wähle unten den Store deines Handys.",
+  "dl_note": "Einmalkauf. Kein Abo. Kein Tracking.",
+  "dl_learn_more": "Mehr über Kepto"
+}

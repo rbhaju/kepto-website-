@@ -6,6 +6,20 @@
 <title>Kepto News · Kepto</title>
 <meta name="description" content="What's new in Kepto, release by release, and how to get a short email when something new arrives.">
 <link rel="canonical" href="https://kepto.com.au/news/">
+<!-- l10n:alternates -->
+<link rel="alternate" hreflang="en" href="https://kepto.com.au/news/">
+<link rel="alternate" hreflang="es" href="https://kepto.com.au/es/news/">
+<link rel="alternate" hreflang="fr" href="https://kepto.com.au/fr/news/">
+<link rel="alternate" hreflang="de" href="https://kepto.com.au/de/news/">
+<link rel="alternate" hreflang="it" href="https://kepto.com.au/it/news/">
+<link rel="alternate" hreflang="pt-BR" href="https://kepto.com.au/pt-br/news/">
+<link rel="alternate" hreflang="id" href="https://kepto.com.au/id/news/">
+<link rel="alternate" hreflang="ja" href="https://kepto.com.au/ja/news/">
+<link rel="alternate" hreflang="ko" href="https://kepto.com.au/ko/news/">
+<link rel="alternate" hreflang="zh-Hans" href="https://kepto.com.au/zh-hans/news/">
+<link rel="alternate" hreflang="zh-Hant" href="https://kepto.com.au/zh-hant/news/">
+<link rel="alternate" hreflang="x-default" href="https://kepto.com.au/news/">
+<!-- /l10n:alternates -->
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kepto">
@@ -40,6 +54,9 @@
 .rel[open]{padding-bottom:18px;}
 .rel > :nth-child(2){margin-top:0;}
 </style>
+<!-- l10n:script -->
+<script>(function(){var K='kepto-lang';function g(){try{return localStorage.getItem(K)}catch(e){return null}}function s(v){try{localStorage.setItem(K,v)}catch(e){}}document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('nav.langs a[data-lang]'):null;if(a)s(a.getAttribute('data-lang'))});if(g()!==null)return;var ua=navigator.userAgent||'';if(navigator.webdriver||/Googlebot|Google-InspectionTool|GoogleOther|AdsBot|Mediapartners|Bingbot|BingPreview|Applebot|DuckDuckBot|YandexBot|Baiduspider|facebookexternalhit|Twitterbot|LinkedInBot|Slackbot|PetalBot|Discordbot|TelegramBot|WhatsApp|Pinterestbot|redditbot|HeadlessChrome|Lighthouse/i.test(ua))return;var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''],p=null;for(var i=0;i<L.length&&p===null;i++){var l=String(L[i]||'').toLowerCase().replace(/_/g,'-'),b=l.split('-')[0];if(b==='en')p='';else if(b==='zh')p=/hant/.test(l)?'zh-hant':/hans/.test(l)?'zh-hans':/-(tw|hk|mo)(-|$)/.test(l)?'zh-hant':'zh-hans';else if(b==='pt')p='pt-br';else if(b==='id'||b==='in')p='id';else if(/^(es|fr|de|it|ja|ko)$/.test(b))p=b;}s('auto-'+(p||'en'));if(p&&!/^\/(es|fr|de|it|pt\-br|id|ja|ko|zh\-hans|zh\-hant)\//.test(location.pathname))location.replace('/'+p+location.pathname+location.search+location.hash);})();</script>
+<!-- /l10n:script -->
 </head>
 <body>
 
@@ -460,6 +477,9 @@
     <div class="foot-links">
       <a href="/">Learn more about Kepto</a><a href="../support/">Support</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../delete-data/">Delete your data</a><a href="/guides/">Guides</a><a href="../news/">News</a>
     </div>
+    <!-- l10n:langs -->
+    <nav class="langs" aria-label="Language"><a href="/news/" lang="en" hreflang="en" data-lang="en" aria-current="page">English</a><a href="/es/news/" lang="es" hreflang="es" data-lang="es">Español</a><a href="/fr/news/" lang="fr" hreflang="fr" data-lang="fr">Français</a><a href="/de/news/" lang="de" hreflang="de" data-lang="de">Deutsch</a><a href="/it/news/" lang="it" hreflang="it" data-lang="it">Italiano</a><a href="/pt-br/news/" lang="pt-BR" hreflang="pt-BR" data-lang="pt-br">Português</a><a href="/id/news/" lang="id" hreflang="id" data-lang="id">Bahasa Indonesia</a><a href="/ja/news/" lang="ja" hreflang="ja" data-lang="ja">日本語</a><a href="/ko/news/" lang="ko" hreflang="ko" data-lang="ko">한국어</a><a href="/zh-hans/news/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-hans">简体中文</a><a href="/zh-hant/news/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-hant">繁體中文</a></nav>
+    <!-- /l10n:langs -->
   </div>
 </footer>
 
